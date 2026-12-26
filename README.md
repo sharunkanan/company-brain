@@ -10,7 +10,7 @@ Anyone can add an entry. It stays out of answers until leadership approves it.
 
 ## Try it
 
-Open the [live demo](https://company-brain-demo.vercel.app), or open `index.html` in a browser. Ask "What discount can I offer?" as Support, then switch to Sales and ask again. Then ask for 15% off.
+Open the [live demo](https://sharun-company-brain.vercel.app), or open `index.html` in a browser. Ask "What discount can I offer?" as Support, then switch to Sales and ask again. Then ask for 15% off.
 
 ## How it works
 
